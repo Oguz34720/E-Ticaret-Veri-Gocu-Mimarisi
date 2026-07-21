@@ -1,0 +1,1 @@
+# E-Ticaret-Veri-Gocu-Mimarisi
