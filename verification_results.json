@@ -1,0 +1,156 @@
+{
+  "test_1_hygiene": {
+    "duplicates_removed": 1,
+    "test_accounts_removed": 1,
+    "valid_count": 2
+  },
+  "test_2_shopify_transform": [
+    {
+      "title": "Smart Sports Watch v4",
+      "body_html": "Premium multi-sport GPS smartwatch",
+      "vendor": "OpenCart Migration",
+      "product_type": "Electronics",
+      "tags": [
+        "Watches",
+        "Smartwatches"
+      ],
+      "collections": [
+        "Electronics"
+      ],
+      "variants_count": 18,
+      "strategy": "DIRECT_GRAPHQL_2000_VARIANTS",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Black",
+            "Silver",
+            "Rose Gold"
+          ]
+        },
+        {
+          "name": "Strap Size",
+          "values": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        },
+        {
+          "name": "Connectivity",
+          "values": [
+            "Bluetooth",
+            "LTE"
+          ]
+        }
+      ],
+      "variants": [],
+      "metafields": []
+    },
+    {
+      "title": "Custom Modular Jacket Elite",
+      "body_html": "All-weather outdoor jacket with customizable modular layers",
+      "vendor": "OpenCart Migration",
+      "product_type": "Apparel",
+      "tags": [
+        "Jackets",
+        "Outdoor"
+      ],
+      "collections": [
+        "Apparel"
+      ],
+      "variants_count": 270,
+      "strategy": "HYBRID_METAFIELD_OVERFLOW",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "name": "Base Color",
+          "values": [
+            "Navy",
+            "Olive",
+            "Charcoal"
+          ]
+        },
+        {
+          "name": "Lining",
+          "values": [
+            "Fleece",
+            "Down",
+            "Synthetic"
+          ]
+        }
+      ],
+      "variants": [],
+      "metafields": [
+        {
+          "namespace": "custom_options",
+          "key": "extended_options_overflow",
+          "value": "[{\"name\": \"Hood Type\", \"values\": [\"Standard\", \"Fur Trim\", \"Tactical\"]}, {\"name\": \"Waterproof Rating\", \"values\": [\"10k\", \"20k\"]}]",
+          "type": "json_string",
+          "description": "Overflow option dimensions (>3) stacked for Shopify 2.0 Metafield resolution"
+        }
+      ]
+    }
+  ],
+  "test_3_cdc_logs": [
+    "[CDC] [U] Replicating to target cache on 'oc_product': ID 101 - {'id': 101, 'price': '189.99'}",
+    "[CDC] [I] Replicating to target cache on 'oc_product': ID 104 - {'id': 104, 'price': '79.99', 'model': 'SKU-NEW-02'}"
+  ],
+  "test_4_rollback": {
+    "final_state": [
+      39,
+      40,
+      41
+    ],
+    "failure_message": "Rollback triggered: CRITICAL: Bulk validation failed for record ID 105!"
+  },
+  "test_5_mikro_envelope": {
+    "Mikro": {
+      "ApiKey": "Mkr_Live_Secret_Key_2026_PoC",
+      "CalismaYili": 2026,
+      "FirmaKodu": "DEF_CORP_01",
+      "KullaniciKodu": "API_USR",
+      "Sifre": "634b913262e80e26ad11196dac396c87"
+    },
+    "Payload": {
+      "sto_kod": "SKU-PRO-01",
+      "sto_isim": "Smart Sports Watch v4",
+      "sto_fiyat": 199.99
+    }
+  },
+  "test_6_type_safety": {
+    "valid_check": true,
+    "invalid_errors": [
+      "Type Collision on 'sto_eldeki_miktar': Expected (<class 'float'>, <class 'int'>), got 'str' value 'ONE_HUNDRED'.",
+      "Type Collision on 'sto_aktif_fl': Expected bool, got 'str' value 'YES_ACTIVE_STRING'."
+    ]
+  },
+  "test_7_rate_limiter": {
+    "q1": "Query approved. Deducted 600 pts. Remaining: 400.0 pts.",
+    "q2": "THROTTLED: Query cost 500 exceeds available capacity of 400.0 pts. Please sleep for 2.00 seconds."
+  },
+  "test_8_paytr_hmac": {
+    "authentic": true,
+    "tampered": false
+  },
+  "test_9_iyzico_zeros": {
+    "10": "10",
+    "10.0": "10",
+    "10.50": "10.5",
+    "10.510": "10.51",
+    "10.51050": "10.5105"
+  },
+  "test_10_swagger": {
+    "path": "C:\\Users\\oguzh\\.gemini\\antigravity\\scratch\\enterprise-migration-poc\\swagger-contracts.yaml",
+    "status": "SUCCESS"
+  }
+}
